@@ -12,37 +12,37 @@
   <text class="title" x="24" y="23">Weekly development breakdown</text>
   <g>
     <text class="label" x="24" y="46">Go</text>
-    <text class="muted" x="118" y="46">14h12m</text>
+    <text class="muted" x="118" y="46">12h9m</text>
     <rect class="track" x="184" y="37" width="200" height="7" rx="3.5" />
-    <rect x="184" y="37" width="80.8" height="7" rx="3.5" fill="#41b883" />
-    <text class="percent" x="443" y="46" text-anchor="end">40.4%</text>
+    <rect x="184" y="37" width="72.2" height="7" rx="3.5" fill="#41b883" />
+    <text class="percent" x="443" y="46" text-anchor="end">36.1%</text>
   </g>
   <g>
     <text class="label" x="24" y="65">Lua</text>
-    <text class="muted" x="118" y="65">7h6m</text>
+    <text class="muted" x="118" y="65">7h45m</text>
     <rect class="track" x="184" y="56" width="200" height="7" rx="3.5" />
-    <rect x="184" y="56" width="40.4" height="7" rx="3.5" fill="#00add8" />
-    <text class="percent" x="443" y="65" text-anchor="end">20.2%</text>
+    <rect x="184" y="56" width="46.0" height="7" rx="3.5" fill="#00add8" />
+    <text class="percent" x="443" y="65" text-anchor="end">23.0%</text>
   </g>
   <g>
     <text class="label" x="24" y="84">Markdown</text>
-    <text class="muted" x="118" y="84">3h29m</text>
+    <text class="muted" x="118" y="84">3h24m</text>
     <rect class="track" x="184" y="75" width="200" height="7" rx="3.5" />
-    <rect x="184" y="75" width="19.8" height="7" rx="3.5" fill="#2c2d72" />
-    <text class="percent" x="443" y="84" text-anchor="end">9.9%</text>
+    <rect x="184" y="75" width="20.2" height="7" rx="3.5" fill="#2c2d72" />
+    <text class="percent" x="443" y="84" text-anchor="end">10.1%</text>
   </g>
   <g>
     <text class="label" x="24" y="103">YAML</text>
-    <text class="muted" x="118" y="103">1h45m</text>
+    <text class="muted" x="118" y="103">1h47m</text>
     <rect class="track" x="184" y="94" width="200" height="7" rx="3.5" />
-    <rect x="184" y="94" width="10.0" height="7" rx="3.5" fill="#3178c6" />
-    <text class="percent" x="443" y="103" text-anchor="end">5.0%</text>
+    <rect x="184" y="94" width="10.6" height="7" rx="3.5" fill="#3178c6" />
+    <text class="percent" x="443" y="103" text-anchor="end">5.3%</text>
   </g>
   <g>
     <text class="label" x="24" y="122">Other</text>
-    <text class="muted" x="118" y="122">8h38m</text>
+    <text class="muted" x="118" y="122">8h33m</text>
     <rect class="track" x="184" y="113" width="200" height="7" rx="3.5" />
-    <rect x="184" y="113" width="49.0" height="7" rx="3.5" fill="#8b949e" />
-    <text class="percent" x="443" y="122" text-anchor="end">24.5%</text>
+    <rect x="184" y="113" width="50.8" height="7" rx="3.5" fill="#8b949e" />
+    <text class="percent" x="443" y="122" text-anchor="end">25.4%</text>
   </g>
 </svg>
