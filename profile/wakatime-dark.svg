@@ -12,37 +12,37 @@
   <text class="title" x="24" y="23">Weekly development breakdown</text>
   <g>
     <text class="label" x="24" y="46">Lua</text>
-    <text class="muted" x="118" y="46">14h5m</text>
+    <text class="muted" x="118" y="46">12h4m</text>
     <rect class="track" x="184" y="37" width="200" height="7" rx="3.5" />
-    <rect x="184" y="37" width="67.2" height="7" rx="3.5" fill="#41b883" />
-    <text class="percent" x="443" y="46" text-anchor="end">33.6%</text>
+    <rect x="184" y="37" width="61.8" height="7" rx="3.5" fill="#41b883" />
+    <text class="percent" x="443" y="46" text-anchor="end">30.9%</text>
   </g>
   <g>
     <text class="label" x="24" y="65">Markdown</text>
-    <text class="muted" x="118" y="65">4h8m</text>
+    <text class="muted" x="118" y="65">3h48m</text>
     <rect class="track" x="184" y="56" width="200" height="7" rx="3.5" />
-    <rect x="184" y="56" width="19.8" height="7" rx="3.5" fill="#00add8" />
-    <text class="percent" x="443" y="65" text-anchor="end">9.9%</text>
+    <rect x="184" y="56" width="19.6" height="7" rx="3.5" fill="#00add8" />
+    <text class="percent" x="443" y="65" text-anchor="end">9.8%</text>
   </g>
   <g>
     <text class="label" x="24" y="84">TOML</text>
-    <text class="muted" x="118" y="84">3h2m</text>
+    <text class="muted" x="118" y="84">3h3m</text>
     <rect class="track" x="184" y="75" width="200" height="7" rx="3.5" />
-    <rect x="184" y="75" width="14.6" height="7" rx="3.5" fill="#2c2d72" />
-    <text class="percent" x="443" y="84" text-anchor="end">7.3%</text>
+    <rect x="184" y="75" width="15.6" height="7" rx="3.5" fill="#2c2d72" />
+    <text class="percent" x="443" y="84" text-anchor="end">7.8%</text>
   </g>
   <g>
-    <text class="label" x="24" y="103">Kotlin</text>
-    <text class="muted" x="118" y="103">2h35m</text>
+    <text class="label" x="24" y="103">Image (</text>
+    <text class="muted" x="118" y="103">2h9m</text>
     <rect class="track" x="184" y="94" width="200" height="7" rx="3.5" />
-    <rect x="184" y="94" width="12.4" height="7" rx="3.5" fill="#3178c6" />
-    <text class="percent" x="443" y="103" text-anchor="end">6.2%</text>
+    <rect x="184" y="94" width="11.0" height="7" rx="3.5" fill="#3178c6" />
+    <text class="percent" x="443" y="103" text-anchor="end">5.5%</text>
   </g>
   <g>
     <text class="label" x="24" y="122">Other</text>
-    <text class="muted" x="118" y="122">18h4m</text>
+    <text class="muted" x="118" y="122">17h55m</text>
     <rect class="track" x="184" y="113" width="200" height="7" rx="3.5" />
-    <rect x="184" y="113" width="86.2" height="7" rx="3.5" fill="#8b949e" />
-    <text class="percent" x="443" y="122" text-anchor="end">43.1%</text>
+    <rect x="184" y="113" width="91.8" height="7" rx="3.5" fill="#8b949e" />
+    <text class="percent" x="443" y="122" text-anchor="end">45.9%</text>
   </g>
 </svg>
